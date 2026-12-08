@@ -1,0 +1,15 @@
+Develop a Python inventory management system with:
+- Product registration
+- Product removal
+- Stock updates
+- Product search
+- Stock availability verification
+- Total inventory value calculation
+- Low-stock alerts
+- JSON import and export
+
+Handle invalid inputs and duplicate products.
+Use only the Python standard library.
+Create at least 20 unit tests.
+Run all tests and report the results.
+Work exclusively in the current directory.

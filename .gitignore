@@ -1,0 +1,10 @@
+.env
+.env.*
+*.jsonl
+auth.json
+.codex/
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.DS_Store
